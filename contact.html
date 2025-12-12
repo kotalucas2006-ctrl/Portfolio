@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<!-- 	
+	Student Name: Dakota J. Lucas
+	File Name: contact.html
+	Date: 12/7/2025
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Page title updated for clarity and branding -->
+  <title>Contact – Dakota J. Lucas Portfolio</title>
+
+  <!-- Unique page description for search engines -->
+  <meta name="description" content="Get in touch with Dakota Lucas using the contact form or find email, phone, and location information.">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Dakota J. Lucas</h1>
+    <figure>
+      <img src="images/dakota_lucas.jpg" alt="Dakota Lucas" height="150" width="150">
+      <figcaption>Student Web Developer</figcaption>
+    </figure>
+  </header>
+
+  <!-- Mobile navigation toggle button (hamburger) -->
+  <button id="hamburger" class="hamburger" aria-label="Toggle navigation">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav>
+    <a href="index.html">Home</a> 
+    <a href="about.html">About Me</a> 
+    <a href="projects.html">Projects</a> 
+    <a href="skills.html">Skills</a> 
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p class="tagline">I'd love to connect! Feel free to reach out using the contact information below, or send me a message using the form.</p>
+
+      <!-- Basic contact details still provided for quick access -->
+      <p><strong>Email:</strong> <a href="mailto:dako42621@brunswickcc.edu">dako42621@brunswickcc.edu</a></p>
+      <p><strong>Phone:</strong> (910) 553-1603</p>
+      <p><strong>Location:</strong> Brunswick Community College</p>
+
+      <!-- ================== Contact Form (added Nov 24, 2025) ================== -->
+      <!-- The form includes five form controls plus a submit button. See CSS for styling rules. -->
+      <form class="contact-form" action="#" method="post">
+        <div class="form-group">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone:</label>
+          <input type="tel" id="phone" name="phone">
+        </div>
+        <div class="form-group">
+          <label for="reason">Reason for Contact:</label>
+          <select id="reason" name="reason">
+            <option value="general">General Inquiry</option>
+            <option value="collaboration">Project Collaboration</option>
+            <option value="feedback">Feedback</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="4" cols="30" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Submit</button>
+      </form>
+      <!-- ======================================================================= -->
+
+      <h3>My School Location</h3>
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3...ef!2sGoogleplex!5e0!3m2!1sen!2sus!4v1600000000000!5m2!1sen!2sus"
+        loading="lazy"
+        allowfullscreen="">
+      </iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Dakota Lucas | Email: <a href="mailto:dako42621@brunswickcc.edu">dako42621@brunswickcc.edu</a></p>
+    <!-- Social media icon linking to GitHub profile -->
+    <div class="social-icons">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="images/github-mark.png" alt="GitHub logo">
+      </a>
+    </div>
+  </footer>
+
+  <!-- Include JavaScript file for hamburger menu functionality -->
+  <script src="script.js"></script>
+
+</body>
+</html>

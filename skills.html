@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!--
+    Student Name: Dakota J. Lucas
+    File Name: skills.html
+    Date: 12/7/2025
+    
+    This page was added for Portfolio version 8.0. It includes a table showcasing
+    my technical proficiencies along with a mobile‑friendly list. The table is
+    hidden on small screens using the existing `tablet-desktop-only` class,
+    while the list appears on mobile via the `mobile-only` class. See
+    the accompanying CSS (styles.css/styles_1.css) for responsive styling.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Page title updated for clarity and branding -->
+  <title>Skills – Dakota J. Lucas Portfolio</title>
+
+  <!-- Unique page description for search engines -->
+  <meta name="description" content="Discover Dakota Lucas's technical skills including HTML5, CSS3, JavaScript, and Python, with years of experience and proficiency levels.">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <!-- Note: use styles_1.css to match the existing naming scheme. A copy of
+       styles_1.css is also saved as styles.css so either link will work. -->
+  <link rel="stylesheet" href="css/styles_1.css">
+</head>
+<body>
+
+  <header>
+    <h1>Dakota J. Lucas</h1>
+    <figure>
+      <img src="images/dakota_lucas.jpg" alt="Dakota Lucas" height="150" width="150">
+      <figcaption>Student Web Developer</figcaption>
+    </figure>
+  </header>
+
+  <!-- Mobile navigation toggle button (hamburger) -->
+  <button id="hamburger" class="hamburger" aria-label="Toggle navigation">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav>
+    <a href="index.html">Home</a> 
+    <a href="about.html">About Me</a> 
+    <a href="projects.html">Projects</a> 
+    <a href="skills.html">Skills</a> 
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <p class="tagline">A snapshot of the technologies I'm learning and using.</p>
+
+      <!-- Mobile list version: visible on mobile using existing classes -->
+      <ul class="skills-list mobile-only">
+        <li><strong>HTML5:</strong> 2 years experience – proficient in semantic markup</li>
+        <li><strong>CSS3:</strong> 2 years experience – strong with responsive layouts & Flexbox</li>
+        <li><strong>JavaScript:</strong> 1.5 years experience – comfortable with DOM manipulation</li>
+        <li><strong>Python:</strong> 1 year experience – focusing on data handling and automation</li>
+      </ul>
+
+      <!-- Desktop/tablet table version: hidden on mobile via tablet-desktop-only class -->
+      <table class="skills-table tablet-desktop-only">
+        <caption>Technology Proficiencies</caption>
+        <thead>
+          <tr>
+            <th>Technology</th>
+            <th>Experience (Years)</th>
+            <th>Proficiency Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML5</td>
+            <td>2</td>
+            <td>Advanced</td>
+          </tr>
+          <tr>
+            <td>CSS3</td>
+            <td>2</td>
+            <td>Advanced</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>1.5</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>Python</td>
+            <td>1</td>
+            <td>Intermediate</td>
+          </tr>
+        </tbody>
+      </table>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Dakota Lucas | Email: <a href="mailto:dako42621@brunswickcc.edu">dako42621@brunswickcc.edu</a></p>
+    <!-- Social media icon linking to GitHub profile -->
+    <div class="social-icons">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="images/github-mark.png" alt="GitHub logo">
+      </a>
+    </div>
+  </footer>
+
+  <!-- Include JavaScript for hamburger menu and other interactions -->
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,477 @@
+body, header, nav, main, footer, section, article, aside, figure, figcaption, img, h1, h2, h3, p, ul, li {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: #f5f5f5;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background-color: #1a1a1a;
+  color: #fff;
+  text-align: center;
+  padding: 1.5em 0;
+}
+
+header h1 {
+  font-size: 2em;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+header img {
+  border-radius: 50%;
+  margin: 0.5em auto;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+header figure {
+  margin-top: 0.5em;
+}
+
+header figcaption {
+  font-style: italic;
+  font-size: 0.95em;
+  margin-top: 0.25em;
+}
+
+nav {
+  background-color: #333;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: block;
+  padding: 0.75em 1em;
+  color: #fefefe;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a + a {
+  border-top: 1px solid #444;
+}
+
+nav a:hover {
+  background-color: #444;
+  color: #00bfff;
+  /* Smooth lift effect on hover for all viewports */
+  transform: translateY(-2px);
+}
+
+main {
+  max-width: 800px;
+  margin: 1.5em auto;
+  padding: 0 1em 2em 1em;
+  text-align: left;
+  background-color: #fff;
+  border-radius: 10px;
+}
+
+main > img {
+  border-radius: 10px;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.75em;
+  margin-bottom: 0.5em;
+}
+
+h3 {
+  font-size: 1.2em;
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+}
+
+p {
+  line-height: 1.6;
+  margin-bottom: 0.75em;
+}
+
+ul {
+  margin: 0.75em 0 0.75em 1.5em;
+}
+
+li {
+  margin-bottom: 0.5em;
+}
+
+.tagline {
+  font-weight: 600;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: #00bfff;
+  color: #1a1a1a;
+  padding: 0.75em 1.2em;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 0.75em;
+}
+
+/* Projects grid layout */
+#projects {
+  margin-top: 1em;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5em;
+  margin-top: 1.5em;
+}
+
+.project-card {
+  background-color: #ffffff;
+  padding: 1.25em;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.project-card h3 {
+  margin-bottom: 0.5em;
+}
+
+.project-card p {
+  margin-bottom: 0.5em;
+}
+
+iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 300px;
+  border-radius: 10px;
+  border: 0;
+  margin-top: 1em;
+}
+
+footer {
+  background-color: #1a1a1a;
+  color: #fff;
+  text-align: center;
+  font-size: 0.9em;
+  padding: 15px 0;
+  margin-top: 2em;
+}
+
+footer a {
+  color: #00bfff;
+  text-decoration: none;
+}
+
+/* Responsive styles */
+.mobile-only {
+  display: inline;
+}
+
+.tablet-desktop-only {
+  display: none;
+}
+
+/* Tablet styles */
+@media screen and (min-width: 768px) {
+
+  main {
+    max-width: 900px;
+  }
+
+  nav a {
+    display: inline-block;
+    border-top: none;
+  }
+
+  nav {
+    text-align: center;
+  }
+
+  nav ul {
+    list-style-type: none;
+  }
+
+  nav li {
+    display: inline-block;
+    margin: 0 0.75em;
+  }
+
+  .mobile-only {
+    display: none;
+  }
+
+  .tablet-desktop-only {
+    display: inline;
+  }
+}
+
+/* Desktop styles */
+@media screen and (min-width: 1024px) {
+  main {
+    max-width: 1100px;
+  }
+
+  header {
+    padding: 2em 0;
+  }
+
+  header h1 {
+    font-size: 2.8em;
+  }
+
+  nav a {
+    padding: 1em 1.5em;
+  }
+
+  nav a:hover {
+    background-color: #00bfff;
+    color: #1a1a1a;
+    transform: translateY(-2px);
+  }
+
+  .btn-primary:hover,
+  .btn-primary:focus {
+    background-color: #1a1a1a;
+    color: #00bfff;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+}
+
+/* ======================================================================
+   Additional table and form styling (added Nov 24, 2025)
+
+   The following rules style the skills table and contact form. The table
+   displays on tablet and desktop screens via the `tablet-desktop-only` class
+   and is hidden on mobile. Conversely, the unordered list uses the
+   `mobile-only` class to appear only on smaller screens. The form styles
+   ensure consistent spacing and responsive behavior.
+======================================================================== */
+
+/* Skills table styles */
+.skills-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1em;
+  font-size: 0.95em;
+}
+
+.skills-table caption {
+  caption-side: top;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+
+.skills-table th,
+.skills-table td {
+  border: 1px solid #ddd;
+  padding: 0.75em;
+  text-align: left;
+}
+
+.skills-table th {
+  background-color: #f2f2f2;
+  font-weight: 600;
+}
+
+.skills-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+/* Skills list styles */
+.skills-list {
+  margin: 1em 0;
+  padding-left: 1.2em;
+  list-style-type: disc;
+}
+
+.skills-list li {
+  margin-bottom: 0.5em;
+}
+
+/* Contact form styles */
+.contact-form {
+  margin-top: 1.5em;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  max-width: 600px;
+  /* Center the form within the main content */
+  padding: 0;
+}
+
+.contact-form .form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.contact-form label {
+  font-weight: 600;
+  margin-bottom: 0.3em;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  font-family: inherit;
+  font-size: 1em;
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  align-self: flex-start;
+  /* Use the existing button styles */
+}
+
+/* Tablet and desktop adjustments for the contact form */
+@media screen and (min-width: 768px) {
+  .contact-form {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1.5em;
+  }
+  .contact-form .form-group {
+    flex: 1 1 45%;
+  }
+  /* Ensure message field spans full width */
+  .contact-form .form-group:nth-last-child(2) {
+    flex-basis: 100%;
+  }
+  .contact-form button {
+    flex-basis: 100%;
+    margin-top: 0.5em;
+  }
+}
+
+/* =====================================================================
+   Mobile navigation and hamburger menu styles (added Dec 7, 2025)
+
+   The following rules implement a collapsible navigation for small screens.
+   On viewports narrower than 768px the primary navigation is hidden by
+   default and replaced with a hamburger button. Clicking the hamburger
+   toggles the `active` class on the <nav> element, revealing the links.
+   On larger viewports the hamburger is hidden and the navigation is
+   displayed normally. Additional transforms on project cards create
+   interactive lift effects on hover.
+======================================================================= */
+
+/* Hamburger button styling */
+.hamburger {
+  display: none;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+/* Build three bars for the icon */
+.hamburger span {
+  display: block;
+  width: 28px;
+  height: 3px;
+  margin: 5px 0;
+  background-color: #ffffff;
+  transition: transform 0.3s ease;
+}
+
+/* Hide nav and show hamburger on small screens */
+@media screen and (max-width: 767px) {
+  nav {
+    display: none;
+  }
+  nav.active {
+    display: block;
+  }
+  .hamburger {
+    display: block;
+    color: #ffffff;
+  }
+}
+
+/* Ensure hamburger is hidden on tablet/desktop */
+@media screen and (min-width: 768px) {
+  .hamburger {
+    display: none;
+  }
+  nav {
+    display: block;
+  }
+}
+
+/* Subtle hover effect on project cards using transform */
+.project-card {
+  transition: transform 0.25s ease;
+}
+
+.project-card:hover {
+  transform: scale(1.03);
+}
+
+/* =====================================================================
+   Social media icon styling (added Dec 11, 2025)
+
+   The following rules style the social media icon added to the footer on
+   every page. Icons scale slightly on larger viewports to remain legible
+   and maintain proper spacing. This helps keep the icon unobtrusive on
+   mobile devices while clearly visible on tablet and desktop screens.
+======================================================================= */
+.social-icons {
+  margin-top: 0.5em;
+}
+
+.social-icons img {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  margin: 0 0.3em;
+  /* Add a white circular backdrop for contrast on the dark footer */
+  background-color: #ffffff;
+  border-radius: 50%;
+  padding: 4px;
+}
+
+@media screen and (min-width: 768px) {
+  .social-icons img {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .social-icons img {
+    width: 40px;
+    height: 40px;
+  }
+}

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- 	
+	Student Name: Dakota J. Lucas
+	File Name: about.html
+	Date: 12/7/2025
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Page title updated for clarity and branding -->
+  <title>Dakota J. Lucas Portfolio – About Me</title>
+
+  <!-- Unique page description for search engines -->
+  <meta name="description" content="Learn about Dakota Lucas, a web development student passionate about creating modern, accessible websites and growing technical skills.">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Dakota J. Lucas</h1>
+    <figure>
+      <img src="images/dakota_lucas.jpg" alt="Dakota Lucas" height="150" width="150">
+      <figcaption>Student Web Developer</figcaption>
+    </figure>
+  </header>
+
+  <!-- Mobile navigation toggle button (hamburger) -->
+  <button id="hamburger" class="hamburger" aria-label="Toggle navigation">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav>
+    <a href="index.html">Home</a> 
+    <a href="about.html">About Me</a> 
+    <a href="projects.html">Projects</a> 
+    <a href="skills.html">Skills</a> 
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <p class="mobile-only">
+      This text is only for mobile users.
+    </p>
+
+    <p class="tablet-desktop-only">
+      This text is only for tablet and desktop users.
+    </p>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p class="tagline">
+        Hello! I'm Dakota, a dedicated student web developer who enjoys creating clean, accessible, and responsive websites.
+      </p>
+
+      <!-- Added audio component so visitors can hear a short welcome message. The
+           <audio> element includes two source formats to maximize browser
+           compatibility (WAV and OGG). Browsers will pick the first format
+           they support. A fallback message is provided for browsers that do
+           not support the audio element. -->
+      <figure>
+        <figcaption>Listen to a short welcome tone:</figcaption>
+        <audio controls preload="metadata">
+          <source src="media/sine.wav" type="audio/wav">
+          <source src="media/sine2.ogg" type="audio/ogg">
+          <!-- Fallback text for older browsers -->
+          Your browser does not support the audio element. Please update your
+          browser to play this audio.
+        </audio>
+      </figure>
+
+      <p>My goal is to grow my skills and build projects that make a positive impact.</p>
+
+      <h3>My Interests and Goals</h3>
+      <ul>
+        <li>Designing user-friendly interfaces</li>
+        <li>Learning advanced JavaScript and Python</li>
+        <li>Building websites for local businesses</li>
+        <li>Collaborating with other developers</li>
+        <li>Continuing to improve accessibility and performance</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Dakota Lucas | Email: <a href="mailto:dako42621@brunswickcc.edu">dako42621@brunswickcc.edu</a></p>
+    <!-- Social media icon linking to GitHub profile -->
+    <div class="social-icons">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <img src="images/github-mark.png" alt="GitHub logo">
+      </a>
+    </div>
+  </footer>
+
+  <!-- Include site-wide JavaScript for navigation and interactions -->
+  <script src="script.js"></script>
+
+</body>
+</html>
